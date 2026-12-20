@@ -2,6 +2,10 @@
 
 Reproducible offline evaluation of a flow-based hybrid intrusion detector on the CIC-IDS2017 MachineLearningCSV release.
 
+## Additional project portfolio
+
+[Browse all 48 LinkedIn cybersecurity and IT project listings](portfolio/README.md).
+
 ## Repository contents
 
 - [Python detector source](hybrid-ids-testbed/src/hybrid_ids.py)
